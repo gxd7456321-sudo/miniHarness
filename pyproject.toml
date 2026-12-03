@@ -1,0 +1,23 @@
+[project]
+name = "miniharness"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "gxd", email = "gxd7456321@outlook.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "deepagents>=0.7.44",
+    "langchain>=1.5.2",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.25",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+miniharness = "miniharness:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
